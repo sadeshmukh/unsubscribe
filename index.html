@@ -13,18 +13,18 @@
       var isMobile = /Mobi|Android|iPhone|iPad|iPod/i.test(ua);
       var target;
       if (isMobile) {
-        target = isIOS ? "ios.html" : "android.html";
+        target = isIOS ? "ios" : "android";
       } else {
-        target = "desktop.html";
+        target = "desktop";
       }
       window.location.replace(target);
     })();
   </script>
   <noscript>
     <nav>
-      <a href="android.html">Android</a>
-      <a href="ios.html">iOS</a>
-      <a href="desktop.html">Desktop</a>
+      <a href="android">Android</a>
+      <a href="ios">iOS</a>
+      <a href="desktop">Desktop</a>
     </nav>
   </noscript>
 </body>
