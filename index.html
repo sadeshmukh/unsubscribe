@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>How to Unsubscribe</title>
+</head>
+<body>
+  <script>
+    (function () {
+      var ua = navigator.userAgent || "";
+      var isIOS = /iPhone|iPad|iPod/i.test(ua);
+      var isMobile = /Mobi|Android|iPhone|iPad|iPod/i.test(ua);
+      var target;
+      if (isMobile) {
+        target = isIOS ? "ios.html" : "android.html";
+      } else {
+        target = "desktop.html";
+      }
+      window.location.replace(target);
+    })();
+  </script>
+  <noscript>
+    <nav>
+      <a href="android.html">Android</a>
+      <a href="ios.html">iOS</a>
+      <a href="desktop.html">Desktop</a>
+    </nav>
+  </noscript>
+</body>
+</html>
